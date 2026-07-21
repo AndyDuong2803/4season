@@ -259,13 +259,13 @@ window.SERVICE_MENU_DATA = {
           type: 'table',
           title: 'Eyelash Extensions',
           rows: [
-            ['Light Volume Lashes - 63% coverage, 1.25 - 1.5 hours', '$100'],
+            ['Light Volume Lashes - 63% coverage, 1.25 - 1.5 hours', '$80'],
             ['Light Volume - 2 Weeks Refill', '$60'],
             ['Light Volume - 3-4 Weeks Refill', '$75'],
-            ['Medium Volume Lashes - 80% coverage, 1.5 - 2 hours', '$130'],
+            ['Medium Volume Lashes - 80% coverage, 1.5 - 2 hours', '$110'],
             ['Medium Volume - 2 Weeks Refill', '$70'],
             ['Medium Volume - 3-4 Weeks Refill', '$85'],
-            ['Dark Volume Lashes - 100% coverage, 2.25 - 3 hours', '$150'],
+            ['Dark Volume Lashes - 100% coverage, 2.25 - 3 hours', '$130'],
             ['Dark Volume - 2 Weeks Refill', '$90'],
             ['Dark Volume - 3-4 Weeks Refill', '$115'],
           ],
@@ -305,8 +305,12 @@ window.SERVICE_MENU_DATA = {
           shapes: ['Almond', 'Coffin', 'Stiletto', 'Square', 'Square Oval', 'Oval'],
           groups: [
             {
+              title: 'Birthday Special',
+              text: '10% off one week before or after your birthday',
+            },
+            {
               title: 'Group Discount',
-              text: '4 people or more: 10% off',
+              text: '4-5 people: 10% off\n6-8 people: 15% off',
             },
           ],
         },
