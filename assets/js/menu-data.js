@@ -106,7 +106,7 @@ window.SERVICE_MENU_DATA = {
         {
           type: 'list',
           title: '01. Regular Pedicure',
-          price: '$35',
+          price: '$38',
           items: [
             'Nails Trimming',
             'Cuticle Clean',
@@ -182,8 +182,8 @@ window.SERVICE_MENU_DATA = {
         },
         {
           type: 'list',
-          title: '06. Cucumber Pedicure',
-          price: '$60',
+          title: '06. Warm Winter Pedicure',
+          price: '$65',
           items: [
             'Nails Trimming',
             'Cuticle Clean',
@@ -198,8 +198,8 @@ window.SERVICE_MENU_DATA = {
         },
         {
           type: 'list',
-          title: '07. Warm Winter Pedicure',
-          price: '$60',
+          title: '07. Pearl Pedicure',
+          price: '$65',
           items: [
             'Nails Trimming',
             'Cuticle Clean',
@@ -214,23 +214,7 @@ window.SERVICE_MENU_DATA = {
         },
         {
           type: 'list',
-          title: '08. Pearl Pedicure',
-          price: '$60',
-          items: [
-            'Nails Trimming',
-            'Cuticle Clean',
-            'Sugar Scrub',
-            'Callus Remover',
-            'Foot Mask',
-            'Paraffin Wax',
-            'Hot Stone Massage',
-            'Hot Towel and Massage with Lotion',
-            'Polish of Your Choice',
-          ],
-        },
-        {
-          type: 'list',
-          title: '09. Tropical Pedicure',
+          title: '08. Tropical Pedicure',
           subtitle: 'Signature pedicure',
           price: '$70',
           items: [
